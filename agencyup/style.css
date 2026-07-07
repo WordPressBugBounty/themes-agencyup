@@ -4,8 +4,8 @@ Theme URI: https://themeansar.com/free-themes/agencyup/
 Author: themeansar
 Author URI: https://themeansar.com
 Description: Agencyup WordPress theme ideal for a business or perfect solutions for corporate, consulting, wedding planners, agency, law firms, finance, law travel, recipes, sport/medical shops, startups, online agencies, portfolios, freelancers, E-commerce.  The theme is responsive, WPML, Retina ready, SEO friendly(Live preview : https://demos.themeansar.com/agencyup/)
-Version: 1.45
-Tested up to: 6.9
+Version: 1.46
+Tested up to: 7.0
 Requires PHP: 7.4
 Requires at least: 6.6
 Tags: one-column, two-columns, right-sidebar, flexible-header, custom-colors, custom-menu, custom-logo, editor-style, featured-images, footer-widgets, sticky-post, threaded-comments, translation-ready, rtl-language-support, blog, e-commerce
@@ -285,7 +285,6 @@ Text Domain: agencyup
 .desk-header .msearch.dropdown-toggle::after {
 	content: inherit;
 }
-
 .top-cart {
     margin-left: 10px;
     margin-right: -2px;
@@ -369,7 +368,6 @@ select:focus {
 .text-start {
 	text-align: left ;
 }
-
 .text-end {
 	text-align: right ;
 }
@@ -420,9 +418,7 @@ select {
 	width: 100%;
     outline: 0;
 }
-
 .input-group .form-control{height: 40px;}
-
 .form-group input[type="text"], 
 .form-group input[type="email"] {
 	height: 40px;
@@ -459,7 +455,6 @@ html { font-size: 16px; }
 @media (min-width: 100px) and (max-width: 768px) {
 	html { font-size: 13px; }
 }
-
 .form-control {
 	border-radius: 0;
     margin-bottom: 20px;
@@ -541,7 +536,6 @@ legend {
 	padding: 0;
 	white-space: normal;
 }
-
 .gallery .gallery-icon img {
     height: auto;
     max-width: 100%;
@@ -559,7 +553,6 @@ fieldset {
     padding: 0.35rem 0.950rem 0.75rem;
 }
 fieldset p { margin: 0px 0 20px; }
-
 .agencyup-blog-post-box input[type="submit"]{
 	
 	padding: 10px 40px;
@@ -713,7 +706,6 @@ ul, ol {
 	display: inline-block;
 	font-size: 16px;
 	line-height: 1;
-	speak: inherit;
 	text-align: center;
 	text-decoration: inherit;
 	text-transform: none;
@@ -832,7 +824,6 @@ embed, iframe, object {
     border-width: 2px;
     border-style: solid;
 }
-
 .btn-theme {
 	border: none;
 }
@@ -888,7 +879,6 @@ button.mfp-close:hover, button.mfp-close:focus {
     transition: all 0.3s ease 0s;
     padding: 8px 15px;
 }
-
 /*---------------------------------------
 	3.1.bs-slider-warraper          
 -----------------------------------------*/
@@ -902,7 +892,6 @@ button.mfp-close:hover, button.mfp-close:focus {
 #bs-slider .owl-pagination {
     bottom: 30px;
 }
-
 .bs-slider-warraper #bs-slider .item img {
 	width: 100%;
 	min-height: 400px;
@@ -1023,7 +1012,6 @@ button.mfp-close:hover, button.mfp-close:focus {
     
     transition: all 0.3s ease 0s;
 }
-
 .owl-carousel .owl-controls .owl-buttons .owl-next {
 	right: 8px;
 }
@@ -1102,9 +1090,7 @@ button.mfp-close:hover, button.mfp-close:focus {
 #content {
 	padding: 60px 0;
 }
-
 .comment-content a,.comment-content a:visited{text-decoration:underline;}
-
 .comment .comment-author a:hover,.comment .comment-author a:focus,.comment .comment-author a:active{color:#08ACD5;text-decoration:underline;}
 
 
@@ -1112,11 +1098,9 @@ button.mfp-close:hover, button.mfp-close:focus {
     margin-bottom: 1.3rem;
     padding: 0;
 }
-
 .edit-link .post-edit-link:hover { 
 	text-decoration: underline; 
 }
-
 .bs-widget.widget_text h2 {
 	font-size: 22px;
 margin-bottom: 15px;
@@ -1186,7 +1170,6 @@ font-weight: 600;
 #bs-slider .owl-pagination {
     bottom: 30px;
 }
-
 .bs-slider-warraper #bs-slider .item img {
 	width: 100%;
 	min-height: 400px;
@@ -1692,9 +1675,7 @@ font-weight: 600;
 	z-index: 9;
 	min-height: 220px;
 }
-
 .bs-blog-post img{ max-width: 100%; }
-
 .comments-area .comment-body {
     position: relative;
     padding: 25px 25px 25px 70px;
@@ -1736,7 +1717,6 @@ font-weight: 600;
     border-width: 1px;
     border-style: solid;
 }
-
 .comments-area .comment-meta .comment-author img {
 	border-radius: 60%;
     position: absolute;
@@ -1757,7 +1737,6 @@ font-weight: 600;
     -ms-justify-content: space-between;
     justify-content: space-between;
 }
-
 .comment-content {
     position: relative;
     z-index: 0;
@@ -1831,7 +1810,6 @@ ol.wp-block-latest-comments {
 	font-weight: 900;
 	padding: 0 5px;
 }
-
 .taxonomy-description {
 line-height: 40px;
 color: #fff;
@@ -2126,7 +2104,6 @@ footer .bs-social li a:hover {
 	padding-left: 0;
 }
 footer .bs-social li span.icon-soci {
-	display: inline-block;
 	float: left;
 	height: 35px;
 	line-height: 35px;
@@ -2180,11 +2157,9 @@ footer .bs-social {
 .wpcf7-form { padding: 0; }
 .wpcf7-form p { margin: 0 0 1.2rem; padding: 0; }
 .wpcf7-form p:last-child { margin: 0; }
-
 .wpcf7-form input[type="text"], .wpcf7-form input[type="email"], .wpcf7-form input[type="url"], .wpcf7-form input[type="password"], .wpcf7-form input[type="search"], .wpcf7-form input[type="number"], .wpcf7-form input[type="tel"], .wpcf7-form input[type="range"], .wpcf7-form input[type="date"], .wpcf7-form input[type="month"], .wpcf7-form input[type="week"], .wpcf7-form input[type="time"], .wpcf7-form input[type="datetime"], .wpcf7-form input[type="datetime-local"], .wpcf7-form input[type="color"], .wpcf7-form textarea {
     margin-top: 6px;
 }
-
 .wpcf7-form input[type="text"], .wpcf7-form input[type="email"], .wpcf7-form input[type="url"], .wpcf7-form input[type="password"], .wpcf7-form input[type="search"], .wpcf7-form input[type="number"], .wpcf7-form input[type="tel"], .wpcf7-form input[type="range"], .wpcf7-form input[type="date"], .wpcf7-form input[type="month"], .wpcf7-form input[type="week"], .wpcf7-form input[type="time"], .wpcf7-form input[type="datetime"], .wpcf7-form input[type="datetime-local"], .wpcf7-form input[type="color"] {
     height: 50px;
 }
@@ -2475,13 +2450,11 @@ footer .agencyup-widget .woocommerce ul.cart_list li img, footer .agencyup-widge
 .woocommerce .quantity .qty {
     padding: 0;
 }
-
 .navigation.pagination .nav-links .page-numbers, .navigation.pagination .nav-links a, .pagination a {
     background-color: #ffffff;
     border: 1px solid #dbdbdb;
     color: #212121;
     cursor: pointer;
-    display: inline-block;
     transition: all 0.3s ease 0s;
     font-size: 18px;
     line-height: 40px;
@@ -2518,7 +2491,6 @@ footer .agencyup-widget .woocommerce ul.cart_list li img, footer .agencyup-widge
     height: 40px;
     box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.12);
 }
-
 .navigation.pagination > li:first-child > a, .navigation.pagination > li:first-child > span {
     border-radius: 30px;
 }
@@ -2530,13 +2502,11 @@ footer .agencyup-widget .woocommerce ul.cart_list li img, footer .agencyup-widge
 	margin-left: -0.5em;
 	margin-right: -0.5em;
 }
-
 .gallery:after {
 	display: table;
 	content: "";
 	clear: both;
 }
-
 .gallery-item {
 	margin: 0;
 	float: left;
@@ -2572,7 +2542,6 @@ footer .agencyup-widget .woocommerce ul.cart_list li img, footer .agencyup-widge
 .gallery-columns-9 .gallery-item {
     width: 11.1111%
 }
-
 .gallery-columns-2 .gallery-item:nth-child(2n+1),
 .gallery-columns-3 .gallery-item:nth-child(3n+1),
 .gallery-columns-4 .gallery-item:nth-child(4n+1),
@@ -2596,7 +2565,6 @@ footer .agencyup-widget .woocommerce ul.cart_list li img, footer .agencyup-widge
     border: 0;
     word-wrap: normal !important;
 }
-
 .screen-reader-text {
     border: 0;
     clip: rect(1px, 1px, 1px, 1px);
@@ -2610,7 +2578,6 @@ footer .agencyup-widget .woocommerce ul.cart_list li img, footer .agencyup-widge
     width: 1px;
     word-wrap: normal !important;
 }
-
 .no-js .some-element .screen-reader-text {
     position: static;
     -webkit-clip-path: none;
@@ -2619,10 +2586,8 @@ footer .agencyup-widget .woocommerce ul.cart_list li img, footer .agencyup-widge
     height: auto;
     margin: 0;
 }
-
 .agencyup-blog-post h1.title, .agencyup-blog-post h1.title a, .agencyup-blog-post .small > p
 { word-wrap: break-word; }
-
 .screen-reader-text:focus {
   background-color: #f1f1f1;
   border-radius: 3px;
@@ -2673,15 +2638,12 @@ div.wpforms-container-full .wpforms-form button[type=submit]
     padding-bottom: 0.500rem;
     line-height: 35px;
 }
-
 .has-larger-font-size{
 	line-height: 35px;	
 }
-
 .wp-block-cover, .wp-block-cover-image {
     margin-bottom: 25px;
 }
-
 .wp-block-button {
     margin: 0 0 25px;
 }
@@ -2755,7 +2717,7 @@ pre {
 		margin-top: 20px;
 	}
 	.btn-tislider {
-    	padding: 5px;
+    	padding: 5px 12px;
     	line-height: 20px;
     	font-size: 14px;
 	}
@@ -2822,21 +2784,16 @@ pre {
 		gap: 10px;
 	}
 }
-
 /*--- Block CSS ---*/
-
 .wp-block-image img, .wp-block-cover img
 {
 	width: 100%;
 	height: auto;
 }
-
 .wp-block-group strong
 {
 	color: #000;
 }
-
-
 /* Social Icons */
 .bs-widget .wp-block-social-links .wp-social-link{
 	padding: 0;

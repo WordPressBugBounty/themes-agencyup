@@ -1,11 +1,11 @@
 ﻿=== Agencyup ===
 Contributors: themeansar
 Tags: one-column, two-columns, right-sidebar, flexible-header, custom-colors, custom-menu, custom-logo, editor-style, featured-images, footer-widgets, sticky-post, threaded-comments, translation-ready, rtl-language-support, blog, e-commerce
-Tested up to: 6.9
+Tested up to: 7.0
 Requires PHP: 7.4
 Requires at least: 6.6
-Stable tag: 1.45
-Version: 1.45
+Stable tag: 1.46
+Version: 1.46
 
 == Theme License & Copyright ==
 Agencyup is distributed under the terms of the GNU GPL
@@ -239,3 +239,8 @@ Source: https://stocksnap.io/photo/working-chromebook-GHIBZPY4FS
 
 --- Version 1.45 ----
 1. Fixed Styling Issue.
+
+--- Version 1.46 ----
+1. Improved CSS layout structure.
+2. Minor CSS fixes and improvements.
+3. Performed compatibility and stability testing with WordPress 7.0.

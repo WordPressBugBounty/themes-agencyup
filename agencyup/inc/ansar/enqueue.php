@@ -57,9 +57,13 @@ add_action( 'customize_preview_init', 'agencyup_customizer_selective_preview' );
 if ( ! function_exists( 'agencyup_admin_scripts' ) ) :
 function agencyup_admin_scripts() {
     wp_enqueue_script( 'agencyup-admin-script', get_template_directory_uri() . '/js/agencyup-admin-script.js', array( 'jquery' ), '', true );
-    wp_localize_script( 'agencyup-admin-script', 'agencyup_ajax_object',
-        array( 'ajax_url' => admin_url( 'admin-ajax.php' ) )
-    );
+
+	wp_localize_script( 'agencyup-admin-script', 'agencyup_ajax_object',
+		array(
+			'ajax_url' => admin_url( 'admin-ajax.php' ),
+			'nonce'    => wp_create_nonce( 'agencyup_admin_ajax_nonce' ),
+		)
+	);
     wp_enqueue_style('agencyup-admin-style-css', get_template_directory_uri() . '/css/customizer-controls.css');
 }
 endif;

@@ -52,7 +52,7 @@ $nav_menu_sticky = get_theme_mod('nav_menu_sticky','sticky');
                             </a>
                           </p>
                           <?php } ?>
-                              <p class="site-description"><?php echo esc_html(bloginfo('description')); ?></p>
+                              <p class="site-description"><?php echo esc_html( get_bloginfo( 'description' ) ); ?></p>
                           </div>
                       <?php endif; ?>
             <!-- navbar-toggle --> 
@@ -77,25 +77,25 @@ $nav_menu_sticky = get_theme_mod('nav_menu_sticky','sticky');
           <!-- Logo image -->  
            <div class="navbar-header"> 
             <div class="navbar-header-logo">
-            <?php the_custom_logo(); 
-                  if (display_header_text()) : ?>
-                    <div class="site-branding-text navbar-brand">
-                        <?php if (is_front_page() || is_home()) { ?>
-                          <h1 class="site-title">
-                          <a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home">
-                          <?php echo esc_html(get_bloginfo( 'name' )); ?></a></h1>
-                        <?php } else { ?>
-                          <p class="site-title"> 
-                            <a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home">
-                            <?php 
-                            echo esc_html(get_bloginfo('name'));
-                            ?>
-                            </a>
-                          </p>
-                          <?php } ?>
-                      <p class="site-description"><?php echo esc_html(bloginfo('description')); ?></p>
-                    </div>
-            <?php endif; ?>
+              <?php the_custom_logo(); 
+              if (display_header_text()) : ?>
+                <div class="site-branding-text navbar-brand">
+                    <?php if (is_front_page() || is_home()) { ?>
+                      <h1 class="site-title">
+                      <a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home">
+                      <?php echo esc_html(get_bloginfo( 'name' )); ?></a></h1>
+                    <?php } else { ?>
+                      <p class="site-title"> 
+                        <a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home">
+                        <?php 
+                        echo esc_html(get_bloginfo('name'));
+                        ?>
+                        </a>
+                      </p>
+                      <?php } ?>
+                  <p class="site-description"><?php echo esc_html( get_bloginfo( 'description' ) ); ?></p>
+                </div>
+              <?php endif; ?>
           </div>
           </div>
           <!-- /Logo -->
@@ -104,8 +104,8 @@ $nav_menu_sticky = get_theme_mod('nav_menu_sticky','sticky');
            <div class="collapse navbar-collapse">
            <?php wp_nav_menu( array(
                 'theme_location' => 'primary',
-                'container'  => 'collapse navbar-collapse',
-                'menu_class' => 'nav navbar-nav ml-auto '.(is_rtl() ? 'sm-rtl' : ''),
+                'container'  => 'collapse navbar-collapse justify-content-end',
+                'menu_class' => 'nav navbar-nav m-0'.(is_rtl() ? 'sm-rtl' : ''),
                 'fallback_cb' => 'agencyup_fallback_page_menu',
                 'walker' => new agencyup_nav_walker()
               ) );

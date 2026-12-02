@@ -42,7 +42,6 @@ class Agencyup_Customizer_Notify {
 		}
 
 	}
-
 	
 	public function setup_config() {
 
@@ -76,7 +75,6 @@ class Agencyup_Customizer_Notify {
 		$agencyup_deactivate_button_label = isset( $this->config['agencyup_deactivate_button_label'] ) ? $this->config['agencyup_deactivate_button_label'] : '';
 
 	}
-
 	
 	public function setup_actions() {
 
@@ -92,7 +90,6 @@ class Agencyup_Customizer_Notify {
 		add_action( 'wp_ajax_ti_customizer_notify_dismiss_recommended_plugins', array( $this, 'agencyup_customizer_notify_dismiss_recommended_plugins_callback' ) );
 
 	}
-
 	
 	public function agencyup_customizer_notify_scripts_for_customizer() {
 
@@ -111,12 +108,12 @@ class Agencyup_Customizer_Notify {
 				'agencyup_ajaxurl'   => esc_url(admin_url( 'admin-ajax.php' )),
 				'template_directory' => esc_url(get_template_directory_uri()),
 				'base_path'          => esc_url(admin_url()),
+				'nonce' 			 => wp_create_nonce( 'agencyup_customizer_notify_nonce' ),
 				'activating_string'  => __( 'Activating', 'agencyup' ),
 			)
 		);
 
 	}
-
 	
 	public function agencyup_plugin_notification_customize_register( $wp_customize ) {
 
@@ -140,22 +137,27 @@ class Agencyup_Customizer_Notify {
 
 	}
 
+	public function agencyup_customizer_notify_dismiss_recommended_action_callback() {
 
-		public function agencyup_customizer_notify_dismiss_recommended_action_callback() {
+		check_ajax_referer( 'agencyup_customizer_notify_nonce', 'nonce' );
+
+		if ( ! current_user_can( 'edit_theme_options' ) ) {
+			wp_die( -1, 403 );
+		}
 
 		global $agencyup_customizer_notify_recommended_actions;
 
-		$action_id = ( isset( $_GET['id'] ) ) ? $_GET['id'] : 0;
+		$action_id = ( isset( $_GET['id'] ) ) ? sanitize_key( wp_unslash( $_GET['id'] ) ) : '';
+		$todo      = ( isset( $_GET['todo'] ) ) ? sanitize_key( wp_unslash( $_GET['todo'] ) ) : '';
 
-		echo esc_html($action_id); 
+		echo esc_html($action_id);
 
 		if ( ! empty( $action_id ) ) {
-
 			
 			if ( get_option( 'agencyup_customizer_notify_show' ) ) {
 
 				$agencyup_customizer_notify_show_recommended_actions = get_option( 'agencyup_customizer_notify_show' );
-				switch ( $_GET['todo'] ) {
+				switch ( $todo ) {
 					case 'add':
 						$agencyup_customizer_notify_show_recommended_actions[ $action_id ] = true;
 						break;
@@ -179,21 +181,30 @@ class Agencyup_Customizer_Notify {
 				}
 			}
 		}
-		die(); 
+		die();
 	}
-
 	
 	public function agencyup_customizer_notify_dismiss_recommended_plugins_callback() {
 
-		$action_id = ( isset( $_GET['id'] ) ) ? $_GET['id'] : 0;
+		check_ajax_referer( 'agencyup_customizer_notify_nonce', 'nonce' );
 
-		echo esc_html($action_id); 
+		if ( ! current_user_can( 'edit_theme_options' ) ) {
+			wp_die( -1, 403 );
+		}
+
+		$action_id = ( isset( $_GET['id'] ) ) ? sanitize_key( wp_unslash( $_GET['id'] ) ) : '';
+		$todo      = ( isset( $_GET['todo'] ) ) ? sanitize_key( wp_unslash( $_GET['todo'] ) ) : '';
+
+		echo esc_html($action_id);
 
 		if ( ! empty( $action_id ) ) {
 
 			$agencyup_lite_customizer_notify_show_recommended_plugins = get_option( 'agencyup_customizer_notify_show_recommended_plugins' );
+			if ( ! is_array( $agencyup_lite_customizer_notify_show_recommended_plugins ) ) {
+				$agencyup_lite_customizer_notify_show_recommended_plugins = array();
+			}
 
-			switch ( $_GET['todo'] ) {
+			switch ( $todo ) {
 				case 'add':
 					$agencyup_lite_customizer_notify_show_recommended_plugins[ $action_id ] = false;
 					break;
@@ -205,5 +216,4 @@ class Agencyup_Customizer_Notify {
 		}
 		die(); 
 	}
-
 }

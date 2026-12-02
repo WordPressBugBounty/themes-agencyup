@@ -75,14 +75,14 @@ $selective_refresh = isset( $wp_customize->selective_refresh ) ? 'postMessage' :
     $wp_customize->add_setting(
         'header_img_bg_color', array( 'sanitize_callback' => 'sanitize_text_field',
         'default' =>'#00000099',
-    ) );
-    
+    ) );    
     $wp_customize->add_control(new Agencyup_Customize_Alpha_Color_Control( $wp_customize,
         'header_img_bg_color', array(
         'label'      => __('Overlay Color', 'agencyup' ),
         'palette' => true,
         'section' => 'header_image')
     ) );
+
     $wp_customize->add_setting('agencyup_title_font_size',
         array(
             'default'           => 50,
@@ -90,7 +90,6 @@ $selective_refresh = isset( $wp_customize->selective_refresh ) ? 'postMessage' :
             'sanitize_callback' => 'sanitize_text_field',
         )
     );
-
     $wp_customize->add_control('agencyup_title_font_size',
         array(
             'label'    => esc_html__('Site Title Size', 'agencyup'),

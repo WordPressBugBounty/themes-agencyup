@@ -129,7 +129,7 @@ class Agencyup_Customizer_Notify_Section extends WP_Customize_Section {
 			$agencyup_lite_customizer_notify_recommended_action['index'] = $key + 1;
 
 			if ( isset( $agencyup_lite_customizer_notify_recommended_action['plugin_slug'] ) ) {
-				$active = $this->check_active( $agencyup_customizer_notify_recommended_action['plugin_slug'] );
+				$active = $this->check_active( $agencyup_customizer_notify_recommended_actions['plugin_slug'] );
 				$agencyup_lite_customizer_notify_recommended_action['url'] = $this->create_action_link( $active['needs'], $agencyup_lite_customizer_notify_recommended_action['plugin_slug'] );
 				if ( $active['needs'] !== 'install' && $active['status'] ) {
 					$agencyup_lite_customizer_notify_recommended_action['class'] = 'active';
@@ -184,7 +184,7 @@ class Agencyup_Customizer_Notify_Section extends WP_Customize_Section {
 
 			switch ( $active['needs'] ) {
 				case 'install':
-					$ti_customizer_notify_recommended_plugin['button_class'] = 'install-now button';
+					$ti_customizer_notify_recommended_plugin['button_class'] = 'install-now button button-primary';
 					$ti_customizer_notify_recommended_plugin['button_label'] = $install_button_label;
 					break;
 				case 'activate':
@@ -193,7 +193,7 @@ class Agencyup_Customizer_Notify_Section extends WP_Customize_Section {
 					break;
 				case 'deactivate':
 					$ti_customizer_notify_recommended_plugin['button_class'] = 'deactivate-now button';
-					$ti_customizer_notify_recommended_plugin['button_label'] = $deactivate_button_label;
+					$ti_customizer_notify_recommended_plugin['button_label'] = $agencyup_deactivate_button_label;
 					break;
 			}
 			$info = $this->call_plugin_api( $slug );
